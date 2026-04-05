@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Punjab Car Rental</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; padding:0; background:#f4f4f4;}
+    header {background:#0a3d62; color:white; padding:20px; text-align:center;}
+    nav {background:#3c6382; padding:10px; text-align:center;}
+    nav a {color:white; margin:0 15px; text-decoration:none; font-weight:bold;}
+    .hero {background:url('https://images.unsplash.com/photo-1549921296-3ecf4a9c9f07') no-repeat center/cover; height:300px; display:flex; align-items:center; justify-content:center; color:white; font-size:30px; font-weight:bold;}
+    .container {padding:20px;}
+    .cars {display:flex; gap:20px; flex-wrap:wrap;}
+    .card {background:white; padding:15px; border-radius:10px; width:300px; box-shadow:0 0 10px rgba(0,0,0,0.1);}
+    .card img {width:100%; border-radius:10px;}
+    .btn {display:inline-block; padding:10px 15px; background:#0a3d62; color:white; text-decoration:none; border-radius:5px; margin-top:10px;}
+    footer {background:#0a3d62; color:white; text-align:center; padding:15px; margin-top:20px;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Punjab Car Rental</h1>
+  <p>Self Drive & Driver Cars Available</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#cars">Cars</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+  Book Your Car in Punjab Today 🚗
+</div>
+
+<div class="container" id="cars">
+  <h2>Our Cars</h2>
+  <div class="cars">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1619767886558-efdc259cde1a" alt="Swift">
+      <h3>Maruti Swift</h3>
+      <p>₹2000/day</p>
+      <a href="#contact" class="btn">Book Now</a>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2" alt="Dzire">
+      <h3>Swift Dzire</h3>
+      <p>₹2500/day</p>
+      <a href="#contact" class="btn">Book Now</a>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1550355291-bbee04a92027" alt="Thar">
+      <h3>Mahindra Thar</h3>
+      <p>₹4000/day</p>
+      <a href="#contact" class="btn">Book Now</a>
+    </div>
+
+  </div>
+</div>
+
+<div class="container" id="about">
+  <h2>About Us</h2>
+  <p>We provide best self drive and driver cars across Punjab including Amritsar, Ludhiana, Jalandhar and Chandigarh. Affordable rates and 24/7 support.</p>
+</div>
+
+<div class="container" id="contact">
+  <h2>Contact Us</h2>
+  <p>📞 Phone: +91 8427042100</p>
+  <p>📧 Email: sunny.nanrae@gmail.com</p>
+</div>
+
+<footer>
+  <p>© 2026 Punjab Car Rental. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
